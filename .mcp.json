@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crea-academy": {
+      "type": "http",
+      "url": "https://mcp.crea.academy/mcp"
+    }
+  }
+}

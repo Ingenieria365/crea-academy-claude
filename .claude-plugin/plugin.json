@@ -1,0 +1,17 @@
+{
+  "name": "crea-academy",
+  "displayName": "Crea Academy",
+  "version": "1.0.0",
+  "description": "Retoma una ruta de Crea Academy a partir de tu progreso, consulta tus logros y guarda borradores personales cuando lo solicites.",
+  "author": {
+    "name": "Ingeniería 365",
+    "url": "https://ingenieria365.com"
+  },
+  "homepage": "https://crea.academy",
+  "repository": "https://github.com/Ingenieria365/crea-academy-claude",
+  "icon": "./assets/crea-symbol.png",
+  "documentationUrl": "https://github.com/Ingenieria365/crea-academy-claude#readme",
+  "supportUrl": "https://crea.academy/soporte",
+  "privacyPolicyUrl": "https://crea.academy/politica-datos",
+  "termsOfServiceUrl": "https://crea.academy/terminos-condiciones"
+}
